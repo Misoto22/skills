@@ -34,7 +34,7 @@ concurrency:
 
 jobs:
   release:
-    uses: Misoto22/ci/.github/workflows/release.yml@cc7dd7f7cf2113627494435195b6d7f2f52f9220 # v0.9.0
+    uses: Misoto22/ci/.github/workflows/release.yml@6dc81d6bc81d58fd2036047a77c5ce5b4db5bcdc # v0.13.0
     with:
       app-client-id: ${{ vars.APP_CLIENT_ID }}
     secrets:
